@@ -1,0 +1,83 @@
+;FFMETADATA1
+title=KAngel | Internet Lost & Found
+comment=Unofficial animated fan stream. Synthetic Japanese voice.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=13500
+title=Starting soon
+[CHAPTER]
+TIMEBASE=1/1000
+START=13500
+END=93316
+title=Midnight roll call
+[CHAPTER]
+TIMEBASE=1/1000
+START=93316
+END=177236
+title=The mystery file
+[CHAPTER]
+TIMEBASE=1/1000
+START=177236
+END=256108
+title=Case 01   /   2:13 AM
+[CHAPTER]
+TIMEBASE=1/1000
+START=256108
+END=345787
+title=Chat gets one vote
+[CHAPTER]
+TIMEBASE=1/1000
+START=345787
+END=442080
+title=Case 02   /   Six seconds
+[CHAPTER]
+TIMEBASE=1/1000
+START=442080
+END=528582
+title=Name that tune
+[CHAPTER]
+TIMEBASE=1/1000
+START=528582
+END=601047
+title=Intermission   /   Hot mic
+[CHAPTER]
+TIMEBASE=1/1000
+START=601047
+END=690757
+title=Case 03   /   Front row
+[CHAPTER]
+TIMEBASE=1/1000
+START=690757
+END=772003
+title=First time here?
+[CHAPTER]
+TIMEBASE=1/1000
+START=772003
+END=853857
+title=A deal is a deal
+[CHAPTER]
+TIMEBASE=1/1000
+START=853857
+END=934925
+title=The meeting spot
+[CHAPTER]
+TIMEBASE=1/1000
+START=934925
+END=1013360
+title=Drawing with chat
+[CHAPTER]
+TIMEBASE=1/1000
+START=1013360
+END=1096000
+title=Screenshot time
+[CHAPTER]
+TIMEBASE=1/1000
+START=1096000
+END=1180000
+title=Last call
+[CHAPTER]
+TIMEBASE=1/1000
+START=1180000
+END=1200000
+title=Good night

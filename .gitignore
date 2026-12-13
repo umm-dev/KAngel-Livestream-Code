@@ -1,0 +1,25 @@
+# Generated media and intermediate state
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.264
+*.so
+*.pkl
+*.npy
+*.onnx
+*.safetensors
+*.qvoice
+*.log
+*.part
+frames/
+at/
+vo/
+pocket-lines/
+upload/
+pocketrun/onnx/
+0.6B/
+ko/
+wh/
