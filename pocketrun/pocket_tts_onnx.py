@@ -1,5 +1,11 @@
 """
 PocketTTS ONNX - bundle-aware ONNX inference for Pocket TTS.
+
+Adapted from deinhofe/pocket-tts-onnx, based on KevinAHM/pocket-tts-onnx.
+Upstream code license: Apache-2.0 (see LICENSE-APACHE-2.0 in this directory).
+Modified for KAngel Livestream Code: disable ONNX Runtime telemetry and
+prefer quantized encoder and text-conditioning files when present.
+Model weights are separately licensed under CC BY 4.0.
 """
 
 import json
